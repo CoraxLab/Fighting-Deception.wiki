@@ -1,13 +1,15 @@
-Welcome to the Corax Lab!
-Corax लैब में आपका स्वागत है!
+# Leicester Anti-Hindu Campaign
+लीसेस्टर हिंदू विरोधी अभियान।
 
-This page contains links to the articles listed on the internet pertaining to the attacks on Hindus in the UK.
-The attacks by Anti-Hindu elements were followed by a disinformation campaign to malign the image of Hindus globally and further their cause. 
-The attacks originated in Leicester, a city in England. Later the attacks spread across the UK.
+## This page contains links to articles listed on the Internet related to attacks on Hindus in the UK. Following the attacks by anti-Hindu elements, a propaganda campaign was launched to tarnish the image of Hindus globally and further their cause. The attacks started in Leicester, a city in England. The attacks later spread across Britain. The internet is full of anti-Hindu propaganda and it has become difficult to fight the oppressor.
 
-इस पृष्ठ में ब्रिटेन में हिंदुओं पर हमलों से संबंधित इंटरनेट पर सूचीबद्ध लेखों के लिंक उपलब्ध हैं।
-हिंदू विरोधी तत्वों के हमलों के बाद विश्व स्तर पर हिंदुओं की छवि खराब करने और उनके कारण को आगे बढ़ाने के लिए एक दुष्प्रचार अभियान चलाया गया।
-हमलों की शुरुआत इंग्लैंड के एक शहर लीसेस्टर में हुई थी। बाद में हमले पूरे ब्रिटेन में फैल गए।
+इस पृष्ठ में ब्रिटेन में हिंदुओं पर हमलों से संबंधित इंटरनेट पर सूचीबद्ध लेखों के लिंक उपलब्ध हैं। हिंदू विरोधी तत्वों के हमलों के बाद, विश्व स्तर पर हिंदुओं की छवि खराब करने और उनके कारण को आगे बढ़ाने के लिए एक प्रचार अभियान शुरू किया गया था। हमले इंग्लैंड के एक शहर लीसेस्टर में शुरू हुए। बाद में हमले पूरे ब्रिटेन में फैल गए। इंटरनेट हिंदू विरोधी प्रचार से भरा है और उत्पीड़क से लड़ना मुश्किल हो गया है।
 
+https://twitter.com/i/status/1572279757072633856
+
+**News Articles**
 
 * Pratap Bhanu Mehta writes: From Leicester to New Jersey, the diaspora is reflecting the divisions of Indian politics [News Article](https://indianexpress.com/article/opinion/columns/pratap-bhanu-mehta-leicester-new-jersey-diaspora-indian-politics-8164609/)
+
+**From Twitter**
+**From Youtube**
