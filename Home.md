@@ -1,1 +1,1 @@
-Welcome to the Fighting-Deception by Corax Lab!
+Welcome to the Corax Lab!
