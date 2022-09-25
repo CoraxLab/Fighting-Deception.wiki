@@ -1,1 +1,1 @@
-Welcome to the Fighting-Deception wiki!
+Welcome to the Fighting-Deception by Corax Lab!
